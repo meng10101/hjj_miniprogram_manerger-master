@@ -1,0 +1,18 @@
+{
+	"name": "sc-traffic-uniapp-plus",
+	"version": "1.0.0",
+	"description": "通用模板",
+	"main": "main.js",
+	"keywords": [
+		"通用模板"
+	],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"js-base64": "^3.7.7",
+		"number-precision": "^1.5.0",
+		"uview-ui": "^2.0.30",
+		"vuex": "^3.6.0"
+	},
+	"id": "sc-traffic-uniapp-plus"
+}

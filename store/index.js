@@ -1,0 +1,21 @@
+import Vue from 'vue'
+import Vuex from 'vuex'
+Vue.use(Vuex)
+import {
+	http
+} from "@/common/http.js"
+
+const files = require.context("./modules", false, /\.js$/);
+let modules = {
+	state: {},
+	mutations: {},
+	actions: {}
+};
+
+files.keys().forEach((key) => {
+	Object.assign(modules.state, files(key)["state"]);
+	Object.assign(modules.mutations, files(key)["mutations"]);
+	Object.assign(modules.actions, files(key)["actions"]);
+});
+const store = new Vuex.Store(modules);
+export default store;
